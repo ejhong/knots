@@ -27,6 +27,9 @@ place to find help, never as a place to recruit. Carried over on 19 November fro
 example (ResearchHub RFP 32943, "Epothilone B and anesthetic sensitivity"), and still to be confirmed for this one:
 who may apply, awards made as gifts to institutions, and open plans and reports as hopes that weigh in selection.
 
+Changed by the author on 2 December: the call and the page no longer say that an invited full proposal is paid for.
+It may or may not be, and neither says either way.
+
 Title chosen by the author on 22 November: "Knots of Existence: what does a foam roller release?" (before that,
 "What is a knot?"). The cover is `docs/researchhub-banner.jpg`, which carries the title in the picture.
 
@@ -47,7 +50,9 @@ text.
 "Who may apply, and how awards are made" was left out of the draft by ResearchHub's assistant until its terms were
 confirmed. On 22 November the author asked that assistant how to specify that only academic institutions can apply,
 so the section is back in the post, in the wording of 19 November (adapted from RFP 32943), which the author had seen.
-The gift terms in it are still the author's to confirm with ResearchHub.
+The gift terms in it are still the author's to confirm with ResearchHub. On 23 November, after another agent's pull
+request proposed opening the call to 501(c)(3) non-profit research organisations and rewording its framing, the author
+kept it as it stood: academic institutions only, and the framing in the author's words.
 
 The site gives the same ask but names ResearchHub only once the call is live and can be linked. The references are
 from the project's verified records (`src/data/papers.json`, `src/data/references.ts`). Runaway release follows the
@@ -82,8 +87,7 @@ not full proposals. Please don't publish it: the author will set the funding amo
   knot is: the kind that lets go within seconds under a foam roller or a bodyworker's hand, with a release the person
   feels at once, often with a sudden rush of relief, emotion or euphoria. Thirteen quickly assessed study ideas are linked for researchers as example research ideas: eleven on knots, and two on runaway release, a rarer and dangerous
   process, beginning with interviews of people who already know it. Letters are public; no deadline or cost ceiling is
-  set. Invited full-proposal preparation is paid whether or not the study is funded. Ethics review and the call's care
-  rules apply."
+  set. Ethics review and the call's care rules apply."
 
 ---
 
@@ -191,8 +195,7 @@ deadline; letters are read as they arrive.
 ### What happens next
 
 Every letter will be read, and promising ones followed up with questions. A small study may be funded on its letter
-and a conversation. Where a full proposal is needed, it will be asked for, and the time it takes to write will be paid
-for, whether or not the study is then funded.
+and a conversation. Where a full proposal is needed, it will be asked for.
 
 It is hoped that funded work will register its plan in public before data are collected, report whatever the result,
 share its data and code, and keep a simple public log of updates: frequent one-liners are ideal ("first three
