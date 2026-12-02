@@ -28,7 +28,10 @@ example (ResearchHub RFP 32943, "Epothilone B and anesthetic sensitivity"), and 
 who may apply, awards made as gifts to institutions, and open plans and reports as hopes that weigh in selection.
 
 Changed by the author on 2 December: the call and the page no longer say that an invited full proposal is paid for.
-It may or may not be, and neither says either way.
+It may or may not be, and neither says either way. Added the same day, after the same change to another call: a
+letter says where its writer would expect to publish; a fourth criterion weighs whether the work could yield a
+significant paper in a peer-reviewed journal, whichever way it comes out; and funded work is hoped to report in such a
+journal where it can. It is a criterion, not a required deliverable, to keep the call's soft tone.
 
 Title chosen by the author on 22 November: "Knots of Existence: what does a foam roller release?" (before that,
 "What is a knot?"). The cover is `docs/researchhub-banner.jpg`, which carries the title in the picture.
@@ -172,8 +175,8 @@ long to write.
 
 - **Your reading of the list.** Which studies are the lowest-hanging fruit, and which should be addressed first,
   including ones you would not take on yourself.
-- **What you would do.** The question, what you would measure, in whom and with what, and what the result might show.
-  If it studies knots, say how you would know they are the ones meant here.
+- **What you would do.** The question, what you would measure, in whom and with what, what the result might show, and
+  where you would expect to publish it. If it studies knots, say how you would know they are the ones meant here.
 - **Who would do it.** The people and their relevant experience, the instruments, laboratory, participants or data
   already to hand, and any competing interests.
 - **Time and cost.** A rough timeline and a rough total cost. If a smaller first step would still tell something, say
@@ -191,15 +194,18 @@ deadline; letters are read as they arrive.
   ones, and a low price alone is not enough.
 - **Experience and capability.** Whether the people, the instruments and the access to participants are in place to do
   it well and without delay.
+- **A significant paper.** Whether the work could yield a significant paper in a peer-reviewed journal, whichever way
+  it comes out. On a question this open, a clean negative result is publishable too.
 
 ### What happens next
 
 Every letter will be read, and promising ones followed up with questions. A small study may be funded on its letter
 and a conversation. Where a full proposal is needed, it will be asked for.
 
-It is hoped that funded work will register its plan in public before data are collected, report whatever the result,
-share its data and code, and keep a simple public log of updates: frequent one-liners are ideal ("first three
-participants recorded", "switched from thermal imaging to laser speckle"). These weigh in selection.
+It is hoped that funded work will register its plan in public before data are collected, report its result, whatever
+it is, in a peer-reviewed journal where it can, share its data and code, and keep a simple public log of updates:
+frequent one-liners are ideal ("first three participants recorded", "switched from thermal imaging to laser
+speckle"). These weigh in selection.
 
 No cost ceiling is set.
 
